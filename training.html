@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Code99 Industry Ready</title>
+    <meta
+      name="description"
+      content="12-week AI agent and interview readiness programme."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div id="bar"></div>
+      <div class="w">
+        <a class="logo" href="index.html">code<span>99</span></a
+        ><button id="menu" aria-expanded="false">Menu</button>
+        <nav>
+          <a href="index.html">Home</a><a href="#plan">12 weeks</a
+          ><a href="#client">Client work</a><a href="#faq">Questions</a
+          ><a href="#apply">Apply</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="dark">
+        <div class="w two">
+          <div>
+            <h1>You’ve learned the tech. Now prove you can ship it.</h1>
+            <p>
+              A 12-week AI agent and interview readiness programme. Build your
+              own agent, work on a real client project and face at least 10 mock
+              interviews.
+            </p>
+            <a class="btn" href="#apply">Apply now</a
+            ><a class="btn ghost" href="#plan">See the 12 weeks</a>
+          </div>
+          <div class="scrub">
+            <label for="wk">Slide through your 12 weeks</label
+            ><output id="wn">Week 1</output>
+            <h3 id="wt">Introduction and assessment</h3>
+            <input id="wk" type="range" min="1" max="12" value="1" />
+            <p id="wc"></p>
+          </div>
+        </div>
+      </section>
+      <script>
+        window.WEEKS = [
+          "Introduction and assessment",
+          "How software teams work",
+          "Requirement to technical design",
+          "Developer workflow",
+          "Agent design and first version",
+          "Tools, RAG and memory",
+          "Evaluation and reliability",
+          "Deployment and demo",
+          "Client onboarding",
+          "Client sprint 1",
+          "Sprint 2 and quality",
+          "Delivery and handover",
+        ];
+      </script>
+      <section id="highlights" class="white">
+        <div class="w">
+          <h2>What you take with you</h2>
+          <div class="grid">
+            <div class="card">
+              <h3>Internship certificate</h3>
+              <p>
+                Awarded when you complete the programme and project
+                requirements.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Interview question bank</h3>
+              <p>
+                Curated DSA, technical, AI agent and HR questions to practise.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Real client project</h3>
+              <p>Own stories or modules you can explain in interviews.</p>
+            </div>
+            <div class="card">
+              <h3>10+ mock interviews</h3>
+              <p>One to one, with written feedback.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="plan" class="">
+        <div class="w">
+          <h2>The 12-week plan</h2>
+          <p>Choose a stage to see what you do and deliver each week.</p>
+          <div class="tabs" role="tablist">
+            <button role="tab" data-p="a">Assess, Week 1</button
+            ><button role="tab" data-p="b">Foundations, Weeks 2–4</button
+            ><button role="tab" data-p="c">Your AI agent, Weeks 5–8</button
+            ><button role="tab" data-p="d">Client project, Weeks 9–12</button>
+          </div>
+          <div class="panel" role="tabpanel" id="a">
+            <div style="margin-bottom: 1.25rem">
+              <h3>Week 1: Introduction and assessment</h3>
+              <ul>
+                <li>Coding, SQL, API and AI assessment</li>
+                <li>resume and GitHub review</li>
+                <li>first mock</li>
+              </ul>
+              <p><strong>You deliver:</strong> Personal study plan</p>
+            </div>
+          </div>
+          <div class="panel" role="tabpanel" id="b">
+            <div style="margin-bottom: 1.25rem">
+              <h3>Week 2: How software teams work</h3>
+              <ul>
+                <li>Scrum, Jira, tickets, stand-ups</li>
+                <li>reading an unfamiliar codebase</li>
+              </ul>
+              <p>
+                <strong>You deliver:</strong> Sprint board and code walkthrough
+              </p>
+            </div>
+            <div style="margin-bottom: 1.25rem">
+              <h3>Week 3: Requirement to technical design</h3>
+              <ul>
+                <li>
+                  User stories, API contracts, database schema, agent
+                  architecture
+                </li>
+              </ul>
+              <p>
+                <strong>You deliver:</strong> Architecture diagram and API
+                design
+              </p>
+            </div>
+            <div style="margin-bottom: 1.25rem">
+              <h3>Week 4: Developer workflow</h3>
+              <ul>
+                <li>
+                  Git, pull requests, code review, Postman, debugging, unit
+                  tests
+                </li>
+              </ul>
+              <p><strong>You deliver:</strong> Reviewed pull requests</p>
+            </div>
+          </div>
+          <div class="panel" role="tabpanel" id="c">
+            <div style="margin-bottom: 1.25rem">
+              <h3>Week 5: Agent design and first version</h3>
+              <ul>
+                <li>Use case, model choice, prompts, structured output</li>
+              </ul>
+              <p><strong>You deliver:</strong> First working agent</p>
+            </div>
+            <div style="margin-bottom: 1.25rem">
+              <h3>Week 6: Tools, RAG and memory</h3>
+              <ul>
+                <li>Embeddings, vector search, tool calling, MCP</li>
+              </ul>
+              <p>
+                <strong>You deliver:</strong> Agent with retrieval and tools
+              </p>
+            </div>
+            <div style="margin-bottom: 1.25rem">
+              <h3>Week 7: Evaluation and reliability</h3>
+              <ul>
+                <li>
+                  Evaluation datasets, guardrails, prompt injection, tracing,
+                  cost
+                </li>
+              </ul>
+              <p>
+                <strong>You deliver:</strong> Before and after evaluation report
+              </p>
+            </div>
+            <div style="margin-bottom: 1.25rem">
+              <h3>Week 8: Deployment and demo</h3>
+              <ul>
+                <li>Docker, cloud, secrets, monitoring</li>
+              </ul>
+              <p><strong>You deliver:</strong> Live deployed agent</p>
+            </div>
+          </div>
+          <div class="panel" role="tabpanel" id="d">
+            <div style="margin-bottom: 1.25rem">
+              <h3>Week 9: Client onboarding</h3>
+              <ul>
+                <li>Requirements, codebase, task ownership, sprint planning</li>
+              </ul>
+              <p><strong>You deliver:</strong> Sprint 1 plan</p>
+            </div>
+            <div style="margin-bottom: 1.25rem">
+              <h3>Week 10: Client sprint 1</h3>
+              <ul>
+                <li>Build stories, review code, test, demo to client</li>
+              </ul>
+              <p><strong>You deliver:</strong> Working increment</p>
+            </div>
+            <div style="margin-bottom: 1.25rem">
+              <h3>Week 11: Sprint 2 and quality</h3>
+              <ul>
+                <li>Client feedback, fixes, accuracy and security checks</li>
+              </ul>
+              <p><strong>You deliver:</strong> Release candidate</p>
+            </div>
+            <div style="margin-bottom: 1.25rem">
+              <h3>Week 12: Delivery and handover</h3>
+              <ul>
+                <li>User testing, deployment, client demo, final interview</li>
+              </ul>
+              <p>
+                <strong>You deliver:</strong> Delivered milestone and
+                performance report
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="every" class="white">
+        <div class="w">
+          <h2>Every week</h2>
+          <div class="grid">
+            <div class="card">
+              <h3>Coding round</h3>
+              <p>Timed DSA problems with feedback.</p>
+            </div>
+            <div class="card">
+              <h3>Mock interview</h3>
+              <p>One to one, with written feedback. At least 10 in total.</p>
+            </div>
+            <div class="card">
+              <h3>Study plan check</h3>
+              <p>
+                We assess and guide; you learn. Gaps get a named source and
+                daily practice time.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Aptitude and HR</h3>
+              <p>Aptitude tests and HR mocks every two weeks.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="client" class="">
+        <div class="w">
+          <h2>Real client work</h2>
+          <p>
+            A batch of 8 to 10 works as two teams, each on its own client
+            project. You own specific stories or modules, so you can explain
+            your work in any interview.
+          </p>
+          <div class="grid">
+            <div class="card">
+              <h3>Before you join</h3>
+              <p>A 5-day admission task: a small LLM app with one tool call.</p>
+            </div>
+            <div class="card">
+              <h3>While you build</h3>
+              <p>Sprints, pull requests, code reviews and client demos.</p>
+            </div>
+            <div class="card">
+              <h3>When you finish</h3>
+              <p>
+                GitHub history, a deployed agent and a week 1 to week 12
+                readiness report.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="faq" class="white">
+        <div class="w">
+          <h2>Questions</h2>
+          <details>
+            <summary>Will you teach programming?</summary>
+            <p>
+              No. We assess your skills, give you a study plan and check your
+              progress.
+            </p>
+          </details>
+          <details>
+            <summary>Who should apply?</summary>
+            <p>
+              Final-year engineering students, CS/IT and MCA graduates who can
+              write programs and understand APIs and databases.
+            </p>
+          </details>
+          <details>
+            <summary>Is a job guaranteed?</summary>
+            <p>
+              No. We prepare you and measure your progress, but we do not
+              guarantee placement.
+            </p>
+          </details>
+          <details>
+            <summary>Will this help me get placed?</summary>
+            <p>
+              YES, It's built to get you interview-ready. You'll face at least
+              10 mock interviews, practise coding every week and have your own
+              AI agent project to talk about, so you can walk into campus drives
+              with confidence.
+            </p>
+          </details>
+          <details>
+            <summary>Is a client project certain?</summary>
+            <p>
+              Yes. Every participant works on a real client project in weeks
+              9–12. You'll join a team and own specific stories or modules.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="apply" class="dark">
+        <div class="w">
+          <h2>Apply for the next batch</h2>
+          <p>Tell us who you are and continue on WhatsApp.</p>
+          <form id="enq" style="max-width: 420px">
+            <label>Your name<input type="text" id="nm" required /></label
+            ><label
+              >You are a<select id="bg">
+                <option>final-year student</option>
+                <option>graduate</option>
+                <option>MCA or postgraduate student</option>
+                <option>working professional</option>
+              </select></label
+            ><button class="btn">Send on WhatsApp</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="dark">
+      <div class="w">
+        <p>
+          © 2026 code99.
+          <a href="mailto:code99ai@gmail.com">code99ai@gmail.com</a>,
+          <a href="tel:+919096100340">+91 90961 00340</a>,
+          <a href="https://www.linkedin.com/company/code99ai">LinkedIn</a>
+        </p>
+      </div>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

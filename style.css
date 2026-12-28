@@ -1,0 +1,257 @@
+:root {
+  --navy: #0d1b33;
+  --navy2: #162845;
+  --paper: #f6f7f9;
+  --white: #fff;
+  --ink: #14213a;
+  --mut: #55617a;
+  --acc: #f0a02a;
+  --blue: #2457c5;
+  --line: #dce0e8;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+body {
+  font:
+    400 1.06rem/1.6 "Source Sans 3",
+    system-ui,
+    sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+h1,
+h2,
+h3,
+.logo {
+  font-family: "Schibsted Grotesk", system-ui, sans-serif;
+  line-height: 1.15;
+}
+h1 {
+  font-size: clamp(2.2rem, 7vw, 4rem);
+  letter-spacing: -0.025em;
+}
+h2 {
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  margin-bottom: 0.75rem;
+}
+h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.35rem;
+}
+a {
+  color: inherit;
+}
+.w {
+  max-width: 1080px;
+  margin: auto;
+  padding: 0 1.25rem;
+}
+section {
+  padding: 3.5rem 0;
+}
+p {
+  color: var(--mut);
+  max-width: 62ch;
+}
+.dark {
+  background: var(--navy);
+  color: #fff;
+}
+.dark p,
+.dark li {
+  color: #bcc6da;
+}
+.white {
+  background: var(--white);
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 9;
+  background: var(--navy);
+  color: #fff;
+  border-bottom: 1px solid var(--navy2);
+}
+header .w {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  min-height: 4rem;
+}
+#bar {
+  height: 3px;
+  background: var(--acc);
+  width: 0;
+}
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+.logo span {
+  color: var(--acc);
+}
+nav a {
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.75rem;
+  display: inline-block;
+}
+nav a:hover {
+  color: var(--acc);
+}
+#menu {
+  display: none;
+  font: inherit;
+  background: none;
+  color: #fff;
+  border: 1px solid #435377;
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+}
+.btn {
+  display: inline-block;
+  font:
+    700 1rem "Source Sans 3",
+    sans-serif;
+  background: var(--acc);
+  color: var(--navy);
+  text-decoration: none;
+  border: 2px solid var(--acc);
+  border-radius: 6px;
+  padding: 0.75rem 1.3rem;
+  margin: 1.25rem 0.5rem 0 0;
+  cursor: pointer;
+}
+.ghost {
+  background: none;
+  color: inherit;
+  border-color: currentColor;
+}
+.two {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  align-items: center;
+}
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  margin-top: 1.5rem;
+}
+.card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1.25rem;
+}
+.white .card {
+  background: var(--paper);
+}
+.scrub {
+  background: var(--navy2);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+.scrub output {
+  display: block;
+  font:
+    800 2rem "Schibsted Grotesk",
+    sans-serif;
+  color: var(--acc);
+}
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--acc);
+  height: 2rem;
+}
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding: 1rem 0;
+}
+.tabs button {
+  flex: none;
+  font:
+    600 1rem "Source Sans 3",
+    sans-serif;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--ink);
+  cursor: pointer;
+}
+.tabs button[aria-selected="true"] {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+.panel {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+.panel[hidden] {
+  display: none;
+}
+ul {
+  padding-left: 1.15rem;
+}
+li {
+  margin: 0.25rem 0;
+}
+details {
+  border-bottom: 1px solid var(--line);
+  padding: 1rem 0;
+}
+summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+input[type="text"],
+select {
+  display: block;
+  width: 100%;
+  font: inherit;
+  padding: 0.75rem;
+  margin-top: 0.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+}
+:focus-visible {
+  outline: 3px solid var(--acc);
+  outline-offset: 2px;
+}
+footer {
+  padding: 2rem 0;
+}
+@media (max-width: 700px) {
+  #menu {
+    display: block;
+  }
+  .js nav {
+    display: none;
+    width: 100%;
+  }
+  .js nav.open {
+    display: grid;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
