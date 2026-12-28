@@ -45,7 +45,7 @@ if (f)
     open(
       "https://wa.me/919096100340?text=" +
         encodeURIComponent(
-          "Hi Code99, I am " +
+          "Hi Code99AI, I am " +
             $("#nm").value +
             " (" +
             $("#bg").value +
